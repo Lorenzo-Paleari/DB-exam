@@ -1,0 +1,1 @@
+suggerisco di guardare unicamente Kabba_Paleari_Relazione
